@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spotify Redesign</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+
+  
+  <header class="navbar">
+    <div class="logo">
+      <img src="https://imgs.search.brave.com/T7vLBFvXAOQoQTHkwr3bo974L8Yk1fqnYW8shCn39-8/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9jZG4z/ZC5pY29uc2NvdXQu/Y29tLzNkL2ZyZWUv/dGh1bWIvZnJlZS1z/cG90aWZ5LTNkLWlj/b24tcG5nLWRvd25s/b2FkLTg5NzM0MDku/cG5n" alt="Spotify Logo">
+      <h2>Spotify</h2>
+    </div>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Browse</a>
+      <a href="#">Premium</a>
+     <button>Login</button>
+    </nav>
+    <input type="text" class="search" placeholder="Search music...">
+  </header>
+
+  <section class="hero">
+    <h1 class="effect">Feel the <span>Music</span></h1>
+    <p class="discover">Discover your favorite artists, albums, and playlists.</p>
+    <button id="playBtn">▶ Play Now</button>
+    
+    <div class="music-notes">
+      <span class="note" style="left: 10%; animation-delay: .2s;">🎵</span>
+      <span class="note" style="left: 30%; animation-delay: 1.1s;">🎶</span>
+      <span class="note" style="left: 60%; animation-delay: .6s;">🎵</span>
+      <span class="note" style="left: 80%; animation-delay: 1.7s;">🎶</span>
+    </div>
+  </section>
+
+  
+<section class="playlist">
+  <h2>Hot Right Now</h2>
+  <div class="cards">
+    <div class="card">
+      <img src="https://imgs.search.brave.com/I28qU34Xg7zOWLaewICOziKUgihnM_SfBm3CmS3uKpw/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pMS5z/bmRjZG4uY29tL2Fy/dHdvcmtzLTFWZDNP/TGw0ZWtRaHpZZ2Mt/VmxjekR3LXQ1MDB4/NTAwLmpwZw" alt="Chill Hits">
+      <h3>Chill Hits</h3>
+    </div>
+    <div class="card">
+      <img src="https://imgs.search.brave.com/o0vTmgWoshU-aE9zJlPG0Cktf-z2NilVUUMNZ3w4thY/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pMS5z/bmRjZG4uY29tL2Fy/dHdvcmtzLVZwaHAy/Q29RbTA0V3Niamkt/QVB5TFBRLXQxMDgw/eDEwODAuanBn" alt="Top 50 Global">
+      <h3>Top 50 Global</h3>
+    </div>
+    <div class="card">
+      <img src="https://imgs.search.brave.com/dIFZ0HEQHWNwW74tRIbeuo-kzx4DvRqKCI5r6XvNvmA/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL0kv/NjF1Wms0QWR1K0wu/anBn" alt="Bollywood Beats">
+      <h3>Bollywood Beats</h3>
+    </div>
+    <div class="card">
+      <img src="https://imgs.search.brave.com/EBP5a_eoS5trqN-K_J9w_WjnEyz_Q_mFZFdre8w3elI/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9mYXN0/bHktczMuYWxsbXVz/aWMuY29tL3JlbGVh/c2UvbXIwMDAxMzcz/NzQ1L2Zyb250LzIy/MC8zNUdMRzhIR2x0/VzBDalVTMldlVjZ4/eWhNLU9GSTh6RzRs/LXFWcFhYQjFJPS5q/cGc" alt="Focus Flow">
+      <h3>Focus Flow</h3>
+    </div>
+  </div>
+</section>
+
+  <footer class="player">
+    <button id="prevBtn">⏮</button>
+    <button id="playPauseBtn">▶</button>
+    <button id="nextBtn">⏭</button>
+    
+<input type="range" min="0" max="100" value="50" class="volume">
+
+  </footer>
+
+</body>
+</html>
